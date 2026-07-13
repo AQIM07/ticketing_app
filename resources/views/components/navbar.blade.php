@@ -47,6 +47,9 @@
                 tabindex="0"
                 class="menu menu-sm dropdown-content mt-3 z-[1] p-2 shadow bg-base-100 rounded-box w-52">
                 <li>
+                    <a href="{{ route('dashboard') }}">Dashboard</a>
+                </li>
+                <li>
                     <a href="{{ route('profile.edit') }}" class="justify-between">
                         Profile <span class="badge">{{ Auth::user()->name }}</span>
                     </a>
