@@ -119,6 +119,18 @@
         </div>
         @endif
 
+        <!-- Related Events -->
+        @if(isset($relatedEvents) && $relatedEvents->count() > 0)
+        <div class="mt-12 mb-8">
+            <h2 class="text-2xl font-bold mb-6">Event Terkait</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                @foreach($relatedEvents as $related)
+                    <x-event-card :event="$related" />
+                @endforeach
+            </div>
+        </div>
+        @endif
+
         <!-- Back Button -->
         <div class="mt-8">
             <a href="{{ route('home') }}" class="btn btn-outline btn-wide">
